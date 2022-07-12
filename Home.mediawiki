@@ -1,0 +1,5 @@
+=Welcome to the VegasScripts wiki!=
+
+----
+
+You will know how to use this script.
