@@ -1,4 +1,4 @@
-### Install
+# Install
 1. [Download](https://github.com/otomad/OtomadHelper/releases/latest) the latest version of this script.
 2. Unzip **ALL** the files in the zip file you've just downloaded to the "Script Menu" folder in the Vegas installation directory.
 > (ie. C:\\Program Files\\VEGAS\\VEGAS Pro 20.0\\Script Menu)
