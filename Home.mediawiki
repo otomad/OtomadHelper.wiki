@@ -1,3 +1,4 @@
+<!-- remove this heading when the wiki is finished or change it so it's not a heading -->
 =Welcome to the Otomad Helper wiki!=
 
 ----
