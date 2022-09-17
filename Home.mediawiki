@@ -3,3 +3,7 @@
 ----
 
 You will know how to use this script.
+
+----
+
+=== <ins>[[Getting Started!|Getting Started with Otomad Helper]]</ins> ===
