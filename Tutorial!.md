@@ -9,7 +9,9 @@
 	4. Click OK button and you're done.
 4. Open Vegas Pro to launch it. Select menu *Tools > Scripting > Otomad Helper* to open.
 
-## Installing under My Documents (to save time and use it across multiple Vegas Pro versions)
+
+***
+### Installing under My Documents
 1. Complete the first 2 steps from the original install method.
 2. Instead of installing into the Vegas Script Menu folder in the Vegas Pro directory.
     1. Create a new folder in My Documents or Documents.
